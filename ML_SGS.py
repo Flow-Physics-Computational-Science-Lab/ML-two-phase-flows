@@ -297,7 +297,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description='simple distributed training job')
     parser.add_argument('total_epochs', type=int, help='Total epochs to train the model')
     parser.add_argument('save_every', type=int, help='How often to save a snapshot')
-    parser.add_argument('--batch_size', default=160, type=int, help='Input batch size on each device')
+    parser.add_argument('--batch_size', type=int, help='Input batch size on each device')
     parser.add_argument("--master_addr", type=str, required=True)
     parser.add_argument("--master_port", type=str, required=True)
 
