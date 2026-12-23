@@ -23,10 +23,11 @@ The study investigates two regimes: a low-Weber-number, corrugation-dominated re
 
 The training objective combines the mean-squared prediction error with a masked mean-squared error relative to the analytical fractal closure:
 
-$$
-\mathcal{L} = \operatorname{MSE}(\delta'_{\mathrm{pred}},\delta'_{\mathrm{true}})
-+ \lambda_f\left\langle M(\delta'_{\mathrm{pred}}-\delta'_f)^2\right\rangle .
-$$
+```math
+\mathcal{L} =
+\mathrm{MSE}(\delta^{\prime}_{\mathrm{pred}}, \delta^{\prime}_{\mathrm{true}})
++ \lambda_f \left\langle M(\delta^{\prime}_{\mathrm{pred}}-\delta^{\prime}_f)^2 \right\rangle
+```
 
 Here, the analytical target $\delta'_f$ is calculated using Eq. (15) of the paper, and the mask $M$ equals one where the DNS-derived subgrid interfacial area density is positive and zero elsewhere. Setting $\lambda_f=0$ recovers the purely data-driven loss.
 
